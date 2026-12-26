@@ -1,0 +1,23 @@
+{
+    "version": "1.0.0",
+    "description": "Data-aware database schema reconciliation for PostgreSQL",
+    "homepage": "https://github.com/marthvon/autom",
+    "license": "Apache-2.0",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/marthvon/autom/releases/download/v1.0.0/autom-windows-x86_64.exe#/autom.exe",
+            "hash": "81a930072039763a7b5431752ea9018bcc43003d02bf4ee542570a94d5654248"
+        }
+    },
+    "bin": "autom.exe",
+    "checkver": {
+        "github": "https://github.com/marthvon/autom"
+    },
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/marthvon/autom/releases/download/v$version/autom-windows-x86_64.exe#/autom.exe"
+            }
+        }
+    }
+}
